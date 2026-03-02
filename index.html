@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON</title>
+    <style>
+        #post-container{
+            max-width: 1100px;
+            margin: 50px auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-gap: 20px;
+            row-gap: 40px;
+            
+        }
+        #post-div{
+            border: 1px solid rgb(179, 20, 20);
+            border-radius: 10px;
+            box-shadow: 1px 1px 1px 1px gray;
+            padding: 10px;
+            height: 100%;
+        }
+        #post-div p{
+            text-align: justify;
+        }
+
+    </style>
+</head>
+<body>
+    <button onclick="loadData()">Data Load</button>
+    <button onclick="loadPost()">Load Post</button>
+
+    <h1>All cards</h1>
+    <div id="post-container">
+        
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
